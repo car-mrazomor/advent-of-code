@@ -1,4 +1,6 @@
 input.txt
+Cargo.toml
+Cargo.lock
 *.out
 *.o
 /target
