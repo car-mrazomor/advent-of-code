@@ -1,5 +1,20 @@
 input.txt
-Cargo.toml
+aoc7
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# Cargo (Rust projects, e.g. aoc-day6)
+target/
+**/*.rs.bk
 Cargo.lock
 *.out
 *.o
